@@ -11,25 +11,30 @@ stem-projects/
 ├── Python/
 │   ├── tempconvert.py
 │   ├── simplelibs.py
-│   └── madlibs.py
+│   ├── madlibs.py
+│   └── solutions/
+│       ├── tempconvert.py
+│       └── simplelibs.py
 └── Web/
     └── stemandtradessite/
         └── index.html
 ```
 
-New to programming? Read the Python programs in the order listed below. Each one builds on the ideas in the one before it.
+New to programming? Start with `tempconvert.py`, then try `simplelibs.py`. Use `madlibs.py` as an example to look at when you build your own.
 
 ## Python
 
 Programs that run in a terminal. They ask you questions, then use your answers.
 
-| File | What it does | What you'll learn |
-| --- | --- | --- |
-| [`tempconvert.py`](Python/tempconvert.py) | Converts a temperature from Fahrenheit to Celsius, then comments on the weather. | Variables, `input()` and `print()`, turning text into a number with `int()`, math, `if` / `elif` / `else` |
-| [`simplelibs.py`](Python/simplelibs.py) | A short Mad Libs game that puts your words into one story. | Using several variables together, comparing text with `==` |
-| [`madlibs.py`](Python/madlibs.py) | A bigger Mad Libs game with a menu of stories. Comments in the code explain each new idea. | Functions, lists and indexes, `for` loops, filling in text with `.format()` |
+| File | How to use it | What it does | What you'll learn |
+| --- | --- | --- | --- |
+| [`tempconvert.py`](Python/tempconvert.py) | Fill it in yourself | Converts a temperature from Fahrenheit to Celsius, then comments on the weather. | Variables, `input()` and `print()`, turning text into a number with `int()`, math, `if` / `elif` / `else` |
+| [`simplelibs.py`](Python/simplelibs.py) | Fill it in yourself | A short Mad Libs game that puts your words into one story. | Using several variables together, comparing text with `==` |
+| [`madlibs.py`](Python/madlibs.py) | Example to look at | A bigger Mad Libs game with a menu of stories. Comments in the code explain each new idea. | Functions, lists and indexes, `for` loops, filling in text with `.format()` |
 
-**`madlibs.py` is unfinished:** the menu shows three stories, but only the first has any text, and it's a placeholder. Choosing 2 or 3 causes an error after you answer the questions. For a challenge, try writing the missing stories in the `storyBodies` list!
+The "fill it in yourself" files only contain steps and hints, so they won't do anything until you add your code. Finished versions are in [`Python/solutions`](Python/solutions). Give it a try before you peek!
+
+**Running `madlibs.py`?** Choose story 1. It only has placeholder text, and stories 2 and 3 haven't been written, so choosing them causes an error.
 
 ### Running a Python program
 
@@ -43,7 +48,7 @@ Programs that run in a terminal. They ask you questions, then use your answers.
 
    If `python` isn't found, try `python3` (Mac and Linux) or `py` (Windows).
 
-`tempconvert.py` only accepts whole numbers, so enter `72` rather than `72.5`.
+The finished `tempconvert.py` only accepts whole numbers, so enter `72` rather than `72.5`.
 
 ## Web
 
