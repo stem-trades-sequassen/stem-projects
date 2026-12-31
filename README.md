@@ -8,6 +8,12 @@ For use by the Camp Sequassen 2024 (and beyond) STEM and Trades Program.
 
 ```
 stem-projects/
+├── Arduino/
+│   ├── README.md
+│   ├── Blink/
+│   ├── TrafficLight/
+│   ├── ButtonLight/
+│   └── DimmerKnob/
 ├── Python/
 │   ├── tempconvert.py
 │   ├── simplelibs.py
@@ -21,6 +27,10 @@ stem-projects/
 ```
 
 New to programming? Start with `tempconvert.py`, then try `simplelibs.py`. Use `madlibs.py` as an example to look at when you build your own.
+
+## Arduino
+
+Beginner projects that use code to control real lights, buttons, and knobs. See the [Arduino README](Arduino/README.md) for the project list, parts, and wiring.
 
 ## Python
 
