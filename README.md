@@ -34,8 +34,6 @@ Programs that run in a terminal. They ask you questions, then use your answers.
 
 The "fill it in yourself" files only contain steps and hints, so they won't do anything until you add your code. Finished versions are in [`Python/solutions`](Python/solutions). Give it a try before you peek!
 
-**Running `madlibs.py`?** Choose story 1. It only has placeholder text, and stories 2 and 3 haven't been written, so choosing them causes an error.
-
 ### Running a Python program
 
 1. Install [Python 3](https://www.python.org/downloads/).
