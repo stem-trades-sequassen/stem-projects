@@ -1,15 +1,20 @@
 # Mad Libs Program
+# Follow the steps below and write your code under each one.
+# Run your program after every step to check that it works!
+# Stuck? Look at madlibs.py for an example.
 
-bodyPart = input("Enter a body part: ")
-color = input("Enter a color: ")
-shape = input("Enter a shape: ")
-favoriteArea = input("Who is your favorite camp area (Don't worry, we're not jealous): ")
-time = input("What time is it in your story? ")
-temperature = input("Was it hot or cold? ")
+# Step 1: Ask the user for the words in your story, and save each one in its own variable.
+# Some ideas: a body part, a color, a shape, their favorite camp area, a time of day.
+# Hint: color = input("Enter a color: ")
 
-if temperature == "hot":
-    print("It was a sweaty day...")
-elif temperature == "cold":
-    print("It was a chilly day...")
 
-print("It was ", time, "and the sky was ", color, ". I was at ", favoriteArea, "working on requirements, when the building suddenly turned", shape, "!")
+# Step 2: Ask the user if it was hot or cold, and save the answer in a variable.
+
+
+# Step 3: If the answer was "hot", print one opening line for your story. If it was "cold", print a different one.
+# Hint: use if and elif. Two equals signs == check if things match, and one equals sign = saves a variable.
+
+
+# Step 4: Print your story, using the variables from Step 1.
+# Hint: print("The sky was", color, "and I was hungry.")
+
